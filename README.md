@@ -1,3 +1,5 @@
+> ⚠️ **ARCHIVED (2026-06-30)** — consolidated into [vgandhi1/ml-system](https://github.com/vgandhi1/ml-system/tree/main/ecommerce-demand-forecast). Development continues there.
+
 # eCommerce Sales Forecasting (ARIMA → Deep Learning)
 
 **Time-series demand forecasting** upgraded from classical **ARIMA(2,1,1)** (R · SQL Server) to an ensemble **LSTM + TFT + N-BEATS** platform with **dbt**, **MLflow**, **FastAPI**, and **Docker Compose**.
